@@ -1,0 +1,5 @@
+# 知识图谱API配置
+KG_BASE_URL=https://ai.yzint.cn/api/knowledge/v1/graph/entity/random
+KNOWLEDGE_BASE_ID=201
+HOP_COUNT=2
+DEFAULT_COUNT=2

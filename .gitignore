@@ -1,0 +1,14 @@
+# Sensitive credentials - DO NOT commit
+config/api_key.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated dataset output (may be large)
+# medicine_qa_dataset.json
+
+# OS
+.DS_Store
+Thumbs.db
